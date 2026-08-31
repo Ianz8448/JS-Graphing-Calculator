@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS Graphing Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="top-bar">
+          <div class="logo">JS Graphing Calculator</div>
+          <button id="addExpression" class="icon-button" title="Add expression">
+            +
+          </button>
+          <button id="settingsButton" class="icon-button" title="Settings">
+            ⚙
+          </button>
+        </div>
+
+        <div id="expressions" class="expressions"></div>
+
+        <div class="sidebar-bottom">
+          <button id="addExpressionBottom">
+            <span>＋</span> Add Expression
+          </button>
+          <button id="resetView">↻ Reset View</button>
+        </div>
+      </aside>
+
+      <main class="graph-container">
+        <canvas id="graphCanvas"></canvas>
+
+        <div id="coordinates" class="coordinates">x: 0 &nbsp;&nbsp; y: 0</div>
+
+        <div class="graph-controls">
+          <button id="zoomIn">+</button>
+          <button id="zoomOut">−</button>
+          <button id="resetViewGraph">⌂</button>
+        </div>
+
+        <div id="settingsPanel" class="settings-panel hidden">
+          <h3>Graph Settings</h3>
+          <label><input type="checkbox" id="gridToggle" checked /> Grid</label>
+          <label><input type="checkbox" id="axesToggle" checked /> Axes</label>
+          <label
+            ><input type="checkbox" id="labelsToggle" checked /> Axis
+            Labels</label
+          >
+        </div>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
